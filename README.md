@@ -268,3 +268,7 @@ The live dataset changes, so results may differ. To score your own labelled pair
 4. Add redaction of personal details, password reset and shared rate limiting.
 5. Move matching to a background queue, and use PostGIS if volumes grow.
 6. Image recognition is not included. Consider it only with its own evaluation.
+
+## Licence
+
+Released under the [MIT License](LICENSE). Data you import keeps its own licence, and map images are © OpenStreetMap contributors.
