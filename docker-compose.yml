@@ -1,0 +1,56 @@
+name: civiclens
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?copy .env.example to .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?copy .env.example to .env}
+      POSTGRES_DB: ${POSTGRES_DB:?copy .env.example to .env}
+    ports: ["127.0.0.1:${DB_PORT:-5433}:5432"]
+    volumes: ["db_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build:
+      context: ./backend
+      args:
+        INSTALL_EMBEDDINGS: ${INSTALL_EMBEDDINGS:-false}
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY in .env}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-tfidf}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      ALLOWED_ORIGINS: http://localhost:${WEB_PORT:-5173},http://127.0.0.1:${WEB_PORT:-5173}
+      UPLOAD_DIR: /srv/uploads
+      HF_HOME: /srv/models
+      FASTEMBED_CACHE_PATH: /srv/models
+    ports: ["127.0.0.1:${API_PORT:-8000}:8000"]
+    volumes:
+      - uploads:/srv/uploads
+      - models:/srv/models
+      - ./data:/srv/data:ro
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:${WEB_PORT:-5173}:80"]
+    depends_on:
+      api: { condition: service_healthy }
+volumes:
+  db_data:
+  uploads:
+  models:

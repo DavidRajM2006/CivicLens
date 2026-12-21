@@ -1,0 +1,33 @@
+{
+  "source": "NYC 311 Service Requests from 2020 to Present",
+  "source_url": "https://data.cityofnewyork.us/d/erm2-nwe9",
+  "licence": "NYC Open Data terms of use. The dataset metadata named no licence when checked on 2026-12-21. Read the current terms before reuse.",
+  "attribution": "NYC 311",
+  "synthetic": false,
+  "columns": {
+    "external_id": "unique_key",
+    "description": ["complaint_type", "descriptor"],
+    "category": "complaint_type",
+    "occurred_at": "created_date",
+    "latitude": "latitude",
+    "longitude": "longitude",
+    "area": "community_board",
+    "location_text": ["incident_address", "borough"],
+    "status": "status"
+  },
+  "category_map": {
+    "Street Condition": "road-damage",
+    "Street Light Condition": "streetlight",
+    "Sewer": "blocked-drain",
+    "Dirty Condition": "waste",
+    "Sidewalk Condition": "footpath",
+    "Damaged Tree": "fallen-tree"
+  },
+  "unmapped_category": "skip",
+  "status_map": {
+    "Open": "new", "Assigned": "under_review", "Started": "in_progress", "In Progress": "in_progress",
+    "Pending": "under_review", "Closed": "resolved"
+  },
+  "date_format": "iso",
+  "timezone": "America/New_York"
+}

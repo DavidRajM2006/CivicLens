@@ -1,0 +1,28 @@
+{
+  "source": "City of Chicago 311 Service Requests",
+  "source_url": "https://data.cityofchicago.org/d/v6vf-nfxy",
+  "licence": "City of Chicago Data Portal terms of use ('See Terms of Use' in the dataset metadata, checked 2026-12-21). Read the current terms before reuse.",
+  "attribution": "City of Chicago",
+  "synthetic": false,
+  "columns": {
+    "external_id": "sr_number",
+    "description": "sr_type",
+    "category": "sr_type",
+    "occurred_at": "created_date",
+    "latitude": "latitude",
+    "longitude": "longitude",
+    "area": "community_area",
+    "location_text": "street_address",
+    "status": "status"
+  },
+  "category_map": {
+    "Pothole in Street Complaint": "pothole",
+    "Street Light Out Complaint": "streetlight",
+    "Missed Garbage Pick-Up Complaint": "waste",
+    "Tree Debris Clean-Up Request": "fallen-tree"
+  },
+  "unmapped_category": "skip",
+  "status_map": { "Open": "new", "Completed": "resolved", "Canceled": "resolved" },
+  "date_format": "iso",
+  "timezone": "America/Chicago"
+}

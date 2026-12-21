@@ -1,0 +1,29 @@
+{
+  "source": "CivicLens synthetic sample",
+  "source_url": null,
+  "licence": "Synthetic data written for this project. Not real complaints.",
+  "attribution": null,
+  "synthetic": true,
+  "columns": {
+    "external_id": "external_id",
+    "description": "description",
+    "category": "category",
+    "occurred_at": "occurred_at",
+    "latitude": "latitude",
+    "longitude": "longitude",
+    "area": "area",
+    "location_text": "landmark",
+    "status": "status"
+  },
+  "category_map": {
+    "Road - Pothole": "pothole",
+    "Drain Blocked": "blocked-drain",
+    "Street Light": "streetlight",
+    "Garbage": "waste",
+    "Water Leak": "water-leak"
+  },
+  "unmapped_category": "skip",
+  "status_map": { "Open": "new", "In progress": "in_progress", "Closed": "resolved" },
+  "date_format": "%Y-%m-%d %H:%M",
+  "timezone": "Asia/Kolkata"
+}

@@ -1,0 +1,9 @@
+external_id,description,category,occurred_at,latitude,longitude,area,landmark,status
+SYN-001,Pothole near the flower market entrance,Road - Pothole,2026-10-02 09:15,12.961200,77.575100,Flower Market Ward,Market entrance,Open
+SYN-002,Large pit in the road at the flower market gate,Road - Pothole,2026-10-03 18:40,12.961320,77.575020,Flower Market Ward,Market gate,Open
+SYN-003,Drain blocked behind the primary school,Drain Blocked,2026-10-04 07:55,12.963900,77.578800,Flower Market Ward,Primary school,In progress
+SYN-004,Street light off for four nights,Street Light,2026-10-04 21:10,,,Flower Market Ward,Sixth cross,Open
+SYN-005,Garbage not collected this week,Garbage,2026-10-05 08:30,12.958700,77.571900,Flower Market Ward,Bus stand,Closed
+SYN-006,Waste heap next to the bus stand,Garbage,2026-10-05 17:05,12.958810,77.571990,Flower Market Ward,Bus stand,Closed
+SYN-007,Noise from a function hall late at night,Noise,2026-10-06 23:20,12.960000,77.570000,Flower Market Ward,Function hall,Open
+SYN-008,Water pipe leaking at the junction,Water Leak,06/10/2026,12.962500,77.573300,Flower Market Ward,Junction,Open

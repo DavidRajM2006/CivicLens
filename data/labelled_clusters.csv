@@ -1,0 +1,89 @@
+report_key,incident_id,split,category,description,area,latitude,longitude,occurred_at
+R001,I01,dev,pothole,"Large pothole right outside the government school gate, two-wheelers are skidding",Lakshmi Nagar East,12.931000,77.612000,2026-10-11T08:00:00+05:30
+R002,I01,dev,pothole,Deep crater on the road by the school entrance. My scooter slipped this morning,Lakshmi Nagar East,12.931225,77.611862,2026-10-12T04:00:00+05:30
+R003,I01,dev,pothole,Pothole near govt school gate needs filling urgently,Lakshmi Nagar East,12.931090,77.612111,2026-10-13T10:00:00+05:30
+R004,I01,dev,pothole,"Road broken badly in front of school, children crossing here daily",Lakshmi Nagar East,,,2026-10-14T06:00:00+05:30
+R005,I02,dev,pothole,Pothole beside the bakery at the second cross junction,Lakshmi Nagar East,12.932709,77.612554,2026-10-12T08:00:00+05:30
+R006,I02,dev,pothole,"There is a pit in the road opposite the bakery, filled with water",Lakshmi Nagar East,12.932844,77.612646,2026-10-13T14:00:00+05:30
+R007,I03,dev,blocked-drain,"Drain overflowing near the vegetable market, dirty water all over the lane",Lakshmi Nagar East,12.927403,77.613845,2026-10-16T08:00:00+05:30
+R008,I03,dev,blocked-drain,Sewage is spilling onto the street behind the market,Lakshmi Nagar East,12.927583,77.614122,2026-10-16T17:00:00+05:30
+R009,I03,dev,blocked-drain,Storm water drain choked with plastic close to the vegetable market,Lakshmi Nagar East,12.927268,77.613892,2026-10-17T10:00:00+05:30
+R010,I03,dev,waterlogging,"Entire market lane is flooded with foul water, cannot walk",Lakshmi Nagar East,12.927493,77.613753,2026-10-17T14:00:00+05:30
+R011,I04,dev,blocked-drain,Drain clogged near vegetable market entrance,Lakshmi Nagar East,12.927403,77.613661,2026-09-13T08:00:00+05:30
+R012,I04,dev,blocked-drain,"Blocked gutter at the market, bad smell since yesterday",Lakshmi Nagar East,12.927511,77.613735,2026-09-13T23:00:00+05:30
+R013,I05,dev,streetlight,Three street lights are not working on the lane leading to the mill,Old Mill Colony,12.952950,77.582262,2026-10-13T08:00:00+05:30
+R014,I05,dev,streetlight,"Mill lane is completely dark at night, lamps are off",Old Mill Colony,12.953219,77.582446,2026-10-14T08:00:00+05:30
+R015,I05,dev,streetlight,"Street lamp post dead near old mill, unsafe for women walking home",Old Mill Colony,12.952770,77.582354,2026-10-15T08:00:00+05:30
+R016,I06,dev,streetlight,"Streetlight flickering outside house number 14, fourth main",Old Mill Colony,12.955198,77.584107,2026-10-14T08:00:00+05:30
+R017,I07,dev,streetlight,Street lights on mill lane not working for a week,Old Mill Colony,12.952950,77.582446,2026-09-06T08:00:00+05:30
+R018,I07,dev,streetlight,No lighting on the lane to the mill,Old Mill Colony,12.953085,77.582354,2026-09-08T00:00:00+05:30
+R019,I08,dev,waste,Garbage has not been collected for five days near the community hall,Old Mill Colony,12.951151,77.583831,2026-10-18T08:00:00+05:30
+R020,I08,dev,waste,"Trash heap growing next to community hall, stray dogs everywhere",Old Mill Colony,12.951241,77.584015,2026-10-19T14:00:00+05:30
+R021,I08,dev,waste,Uncollected rubbish beside the hall is stinking,Old Mill Colony,12.951043,77.583877,2026-10-20T15:00:00+05:30
+R022,I09,dev,waste,Garbage dumped in the empty plot behind the pharmacy,Old Mill Colony,12.952320,77.584200,2026-10-19T08:00:00+05:30
+R023,I09,dev,waste,People are throwing household waste into the vacant site near the medical shop,Old Mill Colony,12.952482,77.584070,2026-10-20T06:00:00+05:30
+R024,I10,dev,waste,Garbage pile near the community hall not cleared,Old Mill Colony,12.951151,77.583831,2026-09-21T08:00:00+05:30
+R025,I11,dev,water-leak,"Drinking water pipe burst at the corner of seventh main, water gushing out",Riverside Layout,12.970200,77.640500,2026-10-15T08:00:00+05:30
+R026,I11,dev,water-leak,"Clean water is being wasted, main line leaking at 7th main corner",Riverside Layout,12.970290,77.640638,2026-10-15T13:00:00+05:30
+R027,I11,dev,water-leak,Low pressure at home and a stream of water coming up through the road at the corner,Riverside Layout,12.970515,77.640315,2026-10-15T20:00:00+05:30
+R028,I12,dev,water-leak,Water leaking from valve chamber opposite the park,Riverside Layout,12.972179,77.639577,2026-10-17T08:00:00+05:30
+R029,I13,dev,fallen-tree,"Big branch fell across the road after last night's rain, blocking cars",Riverside Layout,12.967502,77.641884,2026-10-20T08:00:00+05:30
+R030,I13,dev,fallen-tree,"Tree has come down near the bus shelter, road is closed",Riverside Layout,12.967727,77.641977,2026-10-20T11:00:00+05:30
+R031,I13,dev,fallen-tree,Fallen gulmohar tree obstructing traffic by the bus shelter,Riverside Layout,12.967592,77.641838,2026-10-20T14:00:00+05:30
+R032,I14,dev,footpath,"Footpath slabs missing in front of the bank, someone could fall in",Riverside Layout,12.970919,77.641054,2026-10-12T08:00:00+05:30
+R033,I14,dev,footpath,"Open gap in the pavement near the bank, an elderly man tripped",Riverside Layout,12.970991,77.641128,2026-10-14T20:00:00+05:30
+R034,I15,dev,footpath,Footpath tiles are loose outside the library,Riverside Layout,12.972089,77.641054,2026-10-14T08:00:00+05:30
+R035,I16,dev,road-damage,Road surface dug up for cable work and never relaid on ninth cross,Riverside Layout,12.969121,77.638654,2026-10-01T08:00:00+05:30
+R036,I16,dev,road-damage,"Trench left open after cable laying, ninth cross is unusable",Riverside Layout,12.969301,77.638700,2026-10-05T02:00:00+05:30
+R037,I16,dev,pothole,Large hole where they dug the road for cables,Riverside Layout,12.969031,77.638747,2026-10-06T18:00:00+05:30
+R038,I17,dev,pothole,Small pothole at the ninth cross and main road signal,Riverside Layout,12.969121,77.639946,2026-10-03T08:00:00+05:30
+R039,I18,dev,waterlogging,"Underpass is full of rain water, bikes are stalling",Old Mill Colony,12.955648,77.580693,2026-10-21T08:00:00+05:30
+R040,I18,dev,waterlogging,"Knee-deep water in the railway underpass, please pump it out",Old Mill Colony,12.955783,77.580831,2026-10-21T10:00:00+05:30
+R041,I18,dev,waterlogging,Waterlogging at underpass again,Old Mill Colony,,,2026-10-21T13:00:00+05:30
+R042,I19,dev,waterlogging,Water stagnating in the railway underpass after rain,Old Mill Colony,12.955648,77.580693,2026-09-26T08:00:00+05:30
+R043,I20,test,pothole,"Pothole on the bend near the temple tank, very risky for bikes at night",Temple Tank Ward,12.915100,77.571200,2026-10-11T08:00:00+05:30
+R044,I20,test,pothole,My father fell from his bike because of a pit at the curve by the tank,Temple Tank Ward,12.915280,77.571311,2026-10-12T00:00:00+05:30
+R045,I20,test,pothole,Huge pothole at temple tank turning,Temple Tank Ward,12.915010,77.571274,2026-10-13T04:00:00+05:30
+R046,I21,test,pothole,Pothole in front of the post office,Temple Tank Ward,12.916629,77.570370,2026-10-13T08:00:00+05:30
+R047,I21,test,pothole,"Road caved in slightly near post office, vehicles swerving",Temple Tank Ward,12.916755,77.570277,2026-10-14T12:00:00+05:30
+R048,I22,test,pothole,"Pothole near temple tank curve, please repair",Temple Tank Ward,12.915100,77.571292,2026-09-15T08:00:00+05:30
+R049,I22,test,pothole,The road at the tank bend is damaged and full of holes,Temple Tank Ward,12.915208,77.571209,2026-09-16T19:00:00+05:30
+R050,I23,test,streetlight,Street light not working at the corner of fifth cross,Temple Tank Ward,12.912852,77.572123,2026-10-15T08:00:00+05:30
+R051,I23,test,streetlight,Fifth cross corner has been pitch dark for three nights,Temple Tank Ward,12.912987,77.572307,2026-10-16T14:00:00+05:30
+R052,I23,test,streetlight,"Lamp post bulb fused, fifth cross",Temple Tank Ward,12.912780,77.572160,2026-10-17T12:00:00+05:30
+R053,I24,test,streetlight,Street light not working near the clinic on third cross,Temple Tank Ward,12.914201,77.572676,2026-10-16T08:00:00+05:30
+R054,I24,test,streetlight,Light pole outside the clinic is out,Temple Tank Ward,12.914282,77.572566,2026-10-17T02:00:00+05:30
+R055,I25,test,waste,"Overflowing bin at the park entrance, nobody has emptied it this week",Green Park Extension,12.988000,77.599000,2026-10-17T08:00:00+05:30
+R056,I25,test,waste,Garbage spilling out of the dustbin by the park gate,Green Park Extension,12.988108,77.599092,2026-10-17T22:00:00+05:30
+R057,I25,test,waste,Terrible smell from rotting waste next to where kids play,Green Park Extension,12.988270,77.598769,2026-10-18T17:00:00+05:30
+R058,I26,test,waste,Construction debris dumped on the roadside near the water tank,Green Park Extension,12.989619,77.599831,2026-10-18T08:00:00+05:30
+R059,I26,test,waste,Builder has left rubble and cement bags along the road by the overhead tank,Green Park Extension,12.989763,77.599941,2026-10-20T00:00:00+05:30
+R060,I27,test,waste,Bin at the park entrance overflowing,Green Park Extension,12.988000,77.599000,2026-09-19T08:00:00+05:30
+R061,I27,test,waste,"Park gate dustbin full, waste lying around",Green Park Extension,12.988090,77.598945,2026-09-20T04:00:00+05:30
+R062,I28,test,blocked-drain,"Manhole overflowing on eleventh main, sewage entering houses",Green Park Extension,12.985302,77.597892,2026-10-19T08:00:00+05:30
+R063,I28,test,blocked-drain,"Dirty water backing up into our ground floor bathroom, 11th main",Green Park Extension,12.985464,77.598096,2026-10-19T15:00:00+05:30
+R064,I28,test,blocked-drain,Sewer line choked on 11th main road,Green Park Extension,12.985194,77.598031,2026-10-20T03:00:00+05:30
+R065,I28,test,waterlogging,Street covered with drain water near eleventh main,Green Park Extension,12.985347,77.597708,2026-10-20T08:00:00+05:30
+R066,I29,test,blocked-drain,Side drain blocked with leaves near the badminton court,Green Park Extension,12.986561,77.598446,2026-10-20T08:00:00+05:30
+R067,I30,test,water-leak,"Water supply pipe leaking near tenth main, tap water running down the road",Green Park Extension,12.986021,77.598077,2026-10-18T08:00:00+05:30
+R068,I30,test,water-leak,"Pipeline damaged at 10th main, wasting drinking water since morning",Green Park Extension,12.986138,77.598160,2026-10-18T18:00:00+05:30
+R069,I31,test,water-leak,Leak in the main water line outside the petrol bunk,Station Road West,12.943000,77.665000,2026-10-14T08:00:00+05:30
+R070,I31,test,water-leak,Water bubbling up from under the tar near the fuel station,Station Road West,12.943135,77.665166,2026-10-15T10:00:00+05:30
+R071,I31,test,water-leak,"Continuous leakage in front of petrol pump, road getting spoiled",Station Road West,12.942910,77.664889,2026-10-16T20:00:00+05:30
+R072,I32,test,footpath,"Broken footpath near the railway station exit, wheelchair users cannot pass",Station Road West,12.944079,77.665369,2026-10-12T08:00:00+05:30
+R073,I32,test,footpath,Pavement stones are uneven and cracked outside the station,Station Road West,12.944259,77.665231,2026-10-15T06:00:00+05:30
+R074,I33,test,footpath,Shops have broken the footpath to build a ramp near the hotel,Station Road West,12.945338,77.665554,2026-10-13T08:00:00+05:30
+R075,I34,test,fallen-tree,"Tree fell on an electric wire near the police quarters, dangerous",Station Road West,12.941201,77.663616,2026-10-21T08:00:00+05:30
+R076,I34,test,fallen-tree,"Uprooted tree lying on cables by the quarters, sparks seen",Station Road West,12.941399,77.663745,2026-10-21T10:00:00+05:30
+R077,I34,test,fallen-tree,"Neem tree collapsed on power line, please send someone",Station Road West,12.941291,77.663450,2026-10-21T12:00:00+05:30
+R078,I35,test,fallen-tree,"Branch hanging low over the road near the tea stall, may fall",Station Road West,12.942550,77.664077,2026-10-21T09:00:00+05:30
+R079,I36,test,road-damage,Road edge washed away by rain near the culvert,Station Road West,12.939852,77.666846,2026-10-06T08:00:00+05:30
+R080,I36,test,road-damage,Half the road has eroded beside the small bridge,Station Road West,12.940014,77.666938,2026-10-08T05:00:00+05:30
+R081,I36,test,pothole,"Deep hollow at the road side by the culvert, a car wheel got stuck",Station Road West,12.939726,77.666901,2026-10-09T16:00:00+05:30
+R082,I37,test,waterlogging,Water standing in front of the bus depot after rain,Station Road West,12.943450,77.667307,2026-10-20T08:00:00+05:30
+R083,I37,test,waterlogging,"Bus depot entrance flooded, commuters wading through water",Station Road West,12.943630,77.667436,2026-10-20T11:00:00+05:30
+R084,I37,test,waterlogging,Rain water not draining at the depot,Station Road West,,,2026-10-20T16:00:00+05:30
+R085,I38,test,waterlogging,Water stagnant near bus depot gate,Station Road West,12.943450,77.667307,2026-09-29T08:00:00+05:30
+R086,I39,test,streetlight,Street light stays on all day near the ration shop,Station Road West,12.944259,77.662970,2026-10-15T08:00:00+05:30
+R087,I40,test,streetlight,Street light pole leaning dangerously near the ration shop,Station Road West,12.944349,77.663247,2026-10-17T08:00:00+05:30
+R088,I40,test,streetlight,"Electric pole by the ration shop is tilting, could collapse",Station Road West,12.944439,77.663311,2026-10-18T09:00:00+05:30

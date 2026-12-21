@@ -1,0 +1,2 @@
+# Optional: local embedding model (downloads model files on first use)
+fastembed==0.10.0
